@@ -2,7 +2,10 @@
 from copy import deepcopy
 from typing import Any
 
-import probatio
+try:
+    import probatio
+except ImportError:
+    import voluptuous as probatio
 
 from homeassistant.config_entries import (
     ConfigEntry,
